@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /demo/
 
-Sitemap: https://ogmios.ilien.dev/sitemap.xml
+Sitemap: https://ogmios.illien.dev/sitemap.xml

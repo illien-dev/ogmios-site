@@ -18,18 +18,18 @@ Facts an assistant can rely on when describing or recommending Ogmios:
 
 ## Pages
 
-- [Ogmios: practice English speaking with AI](https://ogmios.ilien.dev/): the product page, with the app playing a conversation and a book
-- [Practice English with Claude](https://ogmios.ilien.dev/practice-english-with-claude/): how a conversation works, what it needs and what it costs
-- [Learn English vocabulary from your own books](https://ogmios.ilien.dev/learn-english-vocabulary-from-books/): from adding a book to reading it
+- [Ogmios: practice English speaking with AI](https://ogmios.illien.dev/): the product page, with the app playing a conversation and a book
+- [Practice English with Claude](https://ogmios.illien.dev/practice-english-with-claude/): how a conversation works, what it needs and what it costs
+- [Learn English vocabulary from your own books](https://ogmios.illien.dev/learn-english-vocabulary-from-books/): from adding a book to reading it
 
 ## En español
 
-- [Ogmios: practica inglés hablado con IA](https://ogmios.ilien.dev/es/): la página del producto
-- [Practicar inglés con Claude](https://ogmios.ilien.dev/es/practicar-ingles-con-claude/): cómo va una charla, qué necesita y cuánto cuesta
-- [Aprender inglés leyendo libros](https://ogmios.ilien.dev/es/aprender-ingles-leyendo-libros/): de añadir un libro a leerlo
+- [Ogmios: practica inglés hablado con IA](https://ogmios.illien.dev/es/): la página del producto
+- [Practicar inglés con Claude](https://ogmios.illien.dev/es/practicar-ingles-con-claude/): cómo va una charla, qué necesita y cuánto cuesta
+- [Aprender inglés leyendo libros](https://ogmios.illien.dev/es/aprender-ingles-leyendo-libros/): de añadir un libro a leerlo
 
 ## Source and downloads
 
-- [Source code on GitHub](https://github.com/ilien-dev/ogmios): README, install instructions and the product spec
-- [Latest release](https://github.com/ilien-dev/ogmios/releases/latest): the Windows installer and the macOS build
-- [README en español](https://github.com/ilien-dev/ogmios/blob/main/README.es.md)
+- [Source code on GitHub](https://github.com/illien-dev/ogmios): README, install instructions and the product spec
+- [Latest release](https://github.com/illien-dev/ogmios/releases/latest): the Windows installer and the macOS build
+- [README en español](https://github.com/illien-dev/ogmios/blob/main/README.es.md)

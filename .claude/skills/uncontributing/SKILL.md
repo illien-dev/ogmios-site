@@ -1,6 +1,6 @@
 ---
 name: uncontributing
-description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Ogmios site repository (ilien-dev/ogmios-site), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles, the short PR format, screenshots) and checks the result with .github/scripts/check-pr.cjs.
+description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Ogmios site repository (illien-dev/ogmios-site), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles, the short PR format, screenshots) and checks the result with .github/scripts/check-pr.cjs.
 ---
 
 # Contributing to Ogmios site
@@ -14,8 +14,8 @@ out the difference. The check script decides, not this text: run it.
 - Ogmios site is the product page of Ogmios, in English and Spanish, whose demos play the app's real interface. If the change does not serve that, say so and stop: it will be rejected.
 - Search before writing anything:
   ```
-  gh pr list --repo ilien-dev/ogmios-site --state all --search "<keywords>"
-  gh issue list --repo ilien-dev/ogmios-site --state all --search "<keywords>"
+  gh pr list --repo illien-dev/ogmios-site --state all --search "<keywords>"
+  gh issue list --repo illien-dev/ogmios-site --state all --search "<keywords>"
   ```
   If a PR or issue already covers it, report it to the user instead of duplicating it.
 - Every change here starts with an issue. Open it (or find it) and wait until the maintainer

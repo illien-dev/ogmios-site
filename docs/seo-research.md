@@ -14,7 +14,7 @@ Research date: 2026-11-16/17. Scope: how people search for this kind of app, wha
   - GitHub via `gh` (`gh search repos`, `gh repo view`, `gh api search/repositories?q=topic:<t>`).
 - **Not obtained:** Google "People also ask" boxes and Google "related searches". Google SERPs were not scraped, and the Bing SERP fetch returned unrelated results for three of four queries (bot handling), so I discarded it. Question-style queries below come from autocomplete and from the FAQ blocks competitors publish in their own FAQPage markup (both verified), not from PAA.
 - **Process note:** the first two autocomplete batches (about 110 seeds) were fetched with plain `curl`/Python against the Google suggest endpoint instead of the Svipall tool. Only generic keyword strings were sent, no user or project data. The remaining batch went through the `svipall` CLI.
-- Current repo state [V, `gh repo view ilien-dev/ogmios`]: description empty, no topics, no homepage URL, 0 stars, licence AGPL-3.0.
+- Current repo state [V, `gh repo view illien-dev/ogmios`]: description empty, no topics, no homepage URL, 0 stars, licence AGPL-3.0.
 
 ---
 
@@ -288,7 +288,7 @@ Other verified facts about GitHub in this space:
 
 > Practice English speaking with AI: open-source desktop app (macOS, Windows) for English conversation practice with Claude. Local speech-to-text, feedback after the conversation instead of mid-sentence, an error memory for recurring mistakes, and vocabulary from your own books with spaced repetition. Bring your own Anthropic API key. Local-first.
 
-[I] Why this shape: GitHub search matches name, description and topics; Google shows `ilien-dev/ogmios: <description>` as the title, truncated at roughly 60 characters, so the first ~45 characters must be the query: "Practice English speaking with AI: open-source desktop app". Every later clause is a keyword people or GitHub search actually use (English conversation practice, Claude, speech-to-text, spaced repetition, Anthropic API key, local-first).
+[I] Why this shape: GitHub search matches name, description and topics; Google shows `illien-dev/ogmios: <description>` as the title, truncated at roughly 60 characters, so the first ~45 characters must be the query: "Practice English speaking with AI: open-source desktop app". Every later clause is a keyword people or GitHub search actually use (English conversation practice, Claude, speech-to-text, spaced repetition, Anthropic API key, local-first).
 
 Shorter variant if 350 feels heavy in the sidebar (176 chars):
 > Practice English speaking with AI: open-source desktop app for English conversation practice with Claude. Feedback after, never mid-sentence. Vocabulary from your own books.
@@ -309,7 +309,7 @@ language-learning-app  open-source
 Swap candidates if one must go: `english-speaking`, `vocabulary-builder`, `llm`, `claude-ai`. Command:
 
 ```
-gh repo edit ilien-dev/ogmios --add-topic language-learning,english-learning,speaking-practice,conversation-practice,ai-tutor,learn-english,english,esl,spaced-repetition,vocabulary,epub,claude,anthropic,byok,speech-to-text,local-first,desktop-app,tauri,language-learning-app,open-source
+gh repo edit illien-dev/ogmios --add-topic language-learning,english-learning,speaking-practice,conversation-practice,ai-tutor,learn-english,english,esl,spaced-repetition,vocabulary,epub,claude,anthropic,byok,speech-to-text,local-first,desktop-app,tauri,language-learning-app,open-source
 ```
 
 ### 4.4 What the README's first screen must contain
@@ -469,7 +469,7 @@ Alternativa (57): `Practicar inglés con IA: conversación con Claude | Ogmios`
 
 | Type | Where | Fields (only verifiable ones) |
 | --- | --- | --- |
-| `SoftwareApplication` | both pages | `name`, `description`, `applicationCategory: "EducationalApplication"`, `operatingSystem: "macOS, Windows"`, `offers: { price: "0", priceCurrency: "USD" }`, `license: https://www.gnu.org/licenses/agpl-3.0.html`, `softwareVersion`, `downloadUrl`, `codeRepository`-style link via `sameAs: https://github.com/ilien-dev/ogmios`, `inLanguage: ["en","es"]`, `isAccessibleForFree: true`, `softwareRequirements: "Anthropic API key or Claude Code"`, `screenshot` |
+| `SoftwareApplication` | both pages | `name`, `description`, `applicationCategory: "EducationalApplication"`, `operatingSystem: "macOS, Windows"`, `offers: { price: "0", priceCurrency: "USD" }`, `license: https://www.gnu.org/licenses/agpl-3.0.html`, `softwareVersion`, `downloadUrl`, `codeRepository`-style link via `sameAs: https://github.com/illien-dev/ogmios`, `inLanguage: ["en","es"]`, `isAccessibleForFree: true`, `softwareRequirements: "Anthropic API key or Claude Code"`, `screenshot` |
 | `FAQPage` | both pages | the 10 questions, text identical to the visible FAQ. [I] Google restricted FAQ rich results to a narrow set of sites in 2023, so do not expect the expandable SERP feature; the markup still helps Bing and AI answer engines, and 9 of 20 competitor pages use it [V] |
 | `WebSite` + `Organization` (or `Person` as publisher) | home | `name`, `url`, `sameAs` GitHub |
 | `SoftwareSourceCode` | optional | `codeRepository`, `programmingLanguage`, `license` |

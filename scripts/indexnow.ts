@@ -4,7 +4,7 @@
 // what the pages say:  bun run indexnow
 // The key is public by design: the engines read it at /<key>.txt to know the site sent it.
 
-const host = "ogmios.ilien.dev";
+const host = "ogmios.illien.dev";
 const key = "163fe5b82efb9289e7bd40288e873c7c";
 
 const sitemap = await (await fetch(`https://${host}/sitemap.xml`)).text();

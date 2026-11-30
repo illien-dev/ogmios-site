@@ -8,12 +8,12 @@
 export type Lang = "en" | "es";
 
 export const LINKS = {
-  repo: "https://github.com/ilien-dev/ogmios",
-  releases: "https://github.com/ilien-dev/ogmios/releases/latest",
-  windows: "https://github.com/ilien-dev/ogmios/releases/latest/download/Ogmios_x64-setup.exe",
-  releasesAll: "https://github.com/ilien-dev/ogmios/releases",
-  issues: "https://github.com/ilien-dev/ogmios/issues",
-  license: "https://github.com/ilien-dev/ogmios/blob/main/LICENSE",
+  repo: "https://github.com/illien-dev/ogmios",
+  releases: "https://github.com/illien-dev/ogmios/releases/latest",
+  windows: "https://github.com/illien-dev/ogmios/releases/latest/download/Ogmios_x64-setup.exe",
+  releasesAll: "https://github.com/illien-dev/ogmios/releases",
+  issues: "https://github.com/illien-dev/ogmios/issues",
+  license: "https://github.com/illien-dev/ogmios/blob/main/LICENSE",
 };
 
 interface Item {

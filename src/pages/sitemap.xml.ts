@@ -3,7 +3,7 @@
 import type { APIRoute } from "astro";
 import { topics } from "../i18n/topics";
 
-const site = "https://ogmios.ilien.dev";
+const site = "https://ogmios.illien.dev";
 const pages = [
   { en: "/", es: "/es/", shots: ["conversation", "feedback", "book", "practice"] },
   ...Object.values(topics.en).map((topic) => ({ en: topic.paths.en, es: topic.paths.es, shots: topic.shots.map((shot) => shot.src) })),

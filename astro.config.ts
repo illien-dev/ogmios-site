@@ -2,7 +2,7 @@ import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://ogmios.ilien.dev",
+  site: "https://ogmios.illien.dev",
   output: "static",
   i18n: {
     locales: ["en", "es"],

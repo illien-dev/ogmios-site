@@ -1,6 +1,6 @@
 {
   "name": "Ogmios site",
-  "repo": "ilien-dev/ogmios-site",
+  "repo": "illien-dev/ogmios-site",
   "defaultBranch": "main",
   "purpose": "is the product page of Ogmios, in English and Spanish, whose demos play the app's real interface.",
   "shipped": [],

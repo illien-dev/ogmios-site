@@ -1,6 +1,6 @@
 # Ogmios site
 
-The product page of [Ogmios](https://github.com/ilien-dev/ogmios): Astro, Tailwind and
+The product page of [Ogmios](https://github.com/illien-dev/ogmios): Astro, Tailwind and
 TypeScript, built with Bun. English at `/`, Spanish at `/es/`. Light and dark follow the
 system until the visitor picks one.
 
@@ -75,7 +75,7 @@ It reads the sitemap, scans each page as a phone and fails under the budget in
 
 ## Deploy
 
-Cloudflare Workers static assets (`wrangler.jsonc`), at `ogmios.ilien.dev`. Workers Builds is
+Cloudflare Workers static assets (`wrangler.jsonc`), at `ogmios.illien.dev`. Workers Builds is
 connected to this repository: every push to `main` is built and deployed.
 
 ## Licence

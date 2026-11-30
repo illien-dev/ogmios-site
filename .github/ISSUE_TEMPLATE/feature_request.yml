@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         One idea per issue. Ogmios site is the product page of Ogmios, in English and Spanish, whose demos play the app's real interface. Ideas outside that purpose will be declined.
-        Search the [issues](https://github.com/ilien-dev/ogmios-site/issues?q=is%3Aissue) and [pull requests](https://github.com/ilien-dev/ogmios-site/pulls?q=is%3Apr) first.
+        Search the [issues](https://github.com/illien-dev/ogmios-site/issues?q=is%3Aissue) and [pull requests](https://github.com/illien-dev/ogmios-site/pulls?q=is%3Apr) first.
   - type: textarea
     id: problem
     attributes:
